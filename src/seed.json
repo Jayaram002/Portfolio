@@ -1,0 +1,221 @@
+{
+  "theme": "cobalt",
+  "sections": [
+    {
+      "id": "intro",
+      "type": "hero",
+      "title": "Jayaram Buddepu",
+      "kicker": "SOFTWARE ENGINEERING · HYDERABAD, INDIA",
+      "body": "Engineering reliable AI & web systems.",
+      "note": "I’m Jayaram Buddepu, a B.Tech Computer Science & Engineering student graduating in 2028. I build privacy-first AI gateways, browser security tools, and data pipelines.",
+      "items": [
+        {
+          "id": "github",
+          "title": "GitHub",
+          "url": "https://github.com/Jayaram002"
+        },
+        {
+          "id": "linkedin",
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/in/jayaram-buddepu-b92411324"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "type": "projects",
+      "title": "Featured builds",
+      "kicker": "SELECTED WORK",
+      "body": "Explore seven projects, from local phishing detection to campaign-data pipelines. Each case study explains what the build does and what it doesn’t.",
+      "items": [
+        {
+          "id": "phish",
+          "title": "PhishGuard",
+          "label": "Security",
+          "graphic": "shield",
+          "body": "A Chrome extension that scores suspicious URLs locally, paired with a dashboard that adds DNS context and optional AI explanations.",
+          "detail": "Extends Adejinmi Dan Toluwase’s MIT-licensed PhishGuard project. The upgrade adds the dashboard, optional Gemini guidance, and error handling. Automatic extension checks run after page load; they do not block initial contact.",
+          "tags": "Chrome Extensions, JavaScript, URL Classification",
+          "url": "https://github.com/Jayaram002/PhishGuard"
+        },
+        {
+          "id": "orbit",
+          "title": "Orbit AI Marketing Agent",
+          "label": "Applied AI",
+          "graphic": "orbit",
+          "body": "A batch pipeline that turns campaign evidence into budget and placement recommendations, built for HackerRank Orchestrate.",
+          "detail": "Processes a 500-request challenge dataset and generates structured CSV output. The batch runs without dashboard AI credentials. The project’s internal checks are separate from HackerRank’s official evaluation.",
+          "tags": "Python, CSV Pipelines, Evaluation",
+          "url": "https://github.com/Jayaram002/Orbit-AI-Marketing-Agent"
+        },
+        {
+          "id": "gateway",
+          "title": "IntelliGateway",
+          "label": "Security",
+          "graphic": "gateway",
+          "body": "An employee AI gateway prototype that masks sensitive patterns, switches models when one fails, and verifies replies against a sample HR policy.",
+          "detail": "The offline demo simulates rate limits, timeouts, and off-topic replies. It checks that the answer matches the request and a specific policy fact before displaying it. Designed for synthetic data.",
+          "tags": "Python, REST API, Failover"
+        },
+        {
+          "id": "aero",
+          "title": "AeroShield AI",
+          "label": "Applied AI",
+          "graphic": "scan",
+          "body": "An airport identity-verification prototype combining document validation, tampering checks and facial verification into a risk workflow.",
+          "detail": "A Python OCR pipeline extracts text from identity documents and stores structured verification records in MongoDB. This is a prototype, not a deployed airport security system.",
+          "tags": "Python, OCR, MongoDB",
+          "url": "https://github.com/Jayaram002/Aeroshield"
+        },
+        {
+          "id": "segments",
+          "title": "Customer Segmentation",
+          "label": "Data",
+          "graphic": "cluster",
+          "body": "A K-Means pipeline for grouping customers by behavioral features, from data cleaning through cluster visualization.",
+          "detail": "Cleaned and normalized the dataset with Pandas and NumPy. Used Matplotlib and Seaborn to explore feature distributions and compare clusters.",
+          "tags": "K-Means, Pandas, NumPy"
+        },
+        {
+          "id": "village",
+          "title": "Village Health Monitoring 2.0",
+          "label": "Web",
+          "graphic": "pulse",
+          "body": "A multilingual web prototype for patients, doctors and ASHA workers with support for English, Hindi and Telugu.",
+          "detail": "Built a responsive web app with an interactive chatbot for common health questions. The prototype was deployed to GitHub Pages.",
+          "tags": "JavaScript, HTML, CSS"
+        },
+        {
+          "id": "traffix",
+          "title": "Traffix",
+          "label": "Applied AI",
+          "graphic": "traffic",
+          "body": "A smart-city traffic prototype from the NeuraX 3.0 hackathon.",
+          "detail": "The project repository documents the prototype and its performance and test work. NeuraX was a 24-hour team hackathon; this was a prototype, not a live city deployment.",
+          "tags": "Smart Cities, Prototyping, Teamwork",
+          "url": "https://github.com/Jayaram002/Traffix"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "type": "timeline",
+      "title": "Profile & experience",
+      "kicker": "RÉSUMÉ / EDUCATION / HACKATHONS",
+      "body": "Classroom foundations, tested through projects and time-boxed builds.",
+      "items": [
+        {
+          "id": "college",
+          "title": "CMR Institute of Technology",
+          "label": "Expected 2028",
+          "body": "B.Tech in Computer Science and Engineering · 8.24 / 10 CGPA · Hyderabad"
+        },
+        {
+          "id": "neura",
+          "title": "NeuraX 3.0",
+          "label": "Sep 2026",
+          "body": "Worked in a four-person team during a 24-hour smart-city hackathon."
+        },
+        {
+          "id": "prompt",
+          "title": "PromptWars Virtual · Challenge 2",
+          "label": "2026",
+          "body": "Certificate of Appreciation for a generative AI solution built using structured prompts."
+        },
+        {
+          "id": "summer",
+          "title": "SummerSaaS · AI Track",
+          "label": "2026",
+          "body": "Built an AI SaaS prototype focused on workflow automation."
+        },
+        {
+          "id": "edtech",
+          "title": "Code4EdTech Hack-A-Thon",
+          "label": "2025",
+          "body": "Represented CMR Institute of Technology and helped build an EdTech prototype in 24 hours."
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "type": "skills",
+      "title": "What I work with",
+      "kicker": "TECHNICAL SKILLS",
+      "body": "",
+      "items": [
+        {
+          "id": "languages",
+          "title": "Programming",
+          "body": "Python, Java, SQL, JavaScript"
+        },
+        {
+          "id": "foundation",
+          "title": "CS fundamentals",
+          "body": "Data structures and algorithms, OOP, DBMS, operating systems, computer networks"
+        },
+        {
+          "id": "data",
+          "title": "Data and ML",
+          "body": "Pandas, NumPy, K-Means, OCR, Matplotlib, Seaborn"
+        },
+        {
+          "id": "platform",
+          "title": "Web and tooling",
+          "body": "HTML, CSS, Bootstrap, MySQL, MongoDB, Git, GitHub"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "type": "timeline",
+      "title": "Certifications",
+      "kicker": "CONTINUED LEARNING",
+      "body": "",
+      "items": [
+        {
+          "id": "aws",
+          "title": "Introduction to Generative AI: Art of the Possible",
+          "label": "Jun 2026",
+          "body": "AWS Training and Certification"
+        },
+        {
+          "id": "hack",
+          "title": "Java (Basic) and SQL (Basic)",
+          "label": "Jun 2026",
+          "body": "HackerRank"
+        },
+        {
+          "id": "forage",
+          "title": "Deloitte Australia Data Analytics Job Simulation",
+          "label": "Dec 2025",
+          "body": "Forage"
+        },
+        {
+          "id": "oracle",
+          "title": "OCI 2025 Certified AI Foundations Associate",
+          "label": "Oct 2025",
+          "body": "Oracle"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Let’s build something useful.",
+      "kicker": "GET IN TOUCH",
+      "body": "Open to software engineering internships and collaborations in applied AI, security, and data.",
+      "items": [
+        {
+          "id": "contactlinkedin",
+          "title": "Connect on LinkedIn",
+          "url": "https://www.linkedin.com/in/jayaram-buddepu-b92411324"
+        },
+        {
+          "id": "contactgithub",
+          "title": "Explore my GitHub",
+          "url": "https://github.com/Jayaram002"
+        }
+      ]
+    }
+  ]
+}
